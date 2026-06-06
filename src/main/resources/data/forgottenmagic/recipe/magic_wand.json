@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  #",
+    " o ",
+    "L  "
+  ],
+  "key": {
+    "#": "minecraft:stick",
+    "o": "minecraft:diamond",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "forgotten-magic:magic_wand",
+    "count": 1
+  }
+}

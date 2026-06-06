@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "forgotten-magic",
+  "version": "${version}",
+  "name": "Forgotten Magic",
+  "description": "A forgotten magic mod.",
+  "authors": [
+    "Me!"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/forgotten-magic/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.forgottenmagic.ForgottenMagic"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
