@@ -40,17 +40,18 @@ public class ModItems {
        2. YOUR ITEMS
        Now, adding new items is just one single, clean line of code!
        ========================================================================= */
-
-
     // wand
     public static final Item MAGIC_WAND = register("magic_wand", LightningWand::new, new Item.Properties().durability(512));
+    public static final Item SPELLBOOK = register("spellbook", Item::new, new Item.Properties());
     
     // Example of how easy it is to add another item later:
     // public static final Item MANA_CRYSTAL = register("mana_crystal", Item::new, new Item.Properties());
-
     public static void initialize() {
         // Get the event for modifying entries in the tools group.
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
-            .register((creativeTab) -> creativeTab.accept(ModItems.MAGIC_WAND));
+            .register((creativeTab) -> {
+                creativeTab.accept(MAGIC_WAND);
+                creativeTab.accept(SPELLBOOK);
+            });
     }
 }
